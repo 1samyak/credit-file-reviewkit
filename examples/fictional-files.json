@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "file_id": "file_alpha",
+      "identity_scope": "demo_scope",
+      "identity_confirmed": true,
+      "subject_id": "subject_demo",
+      "as_of": "2025-01-31",
+      "records": [
+        {
+          "account_id": "account_demo",
+          "currency": "INR",
+          "minor_digits": 2,
+          "balance_minor": 20000,
+          "status": "open",
+          "opened_on": "2024-12-01"
+        }
+      ]
+    },
+    {
+      "file_id": "file_beta",
+      "identity_scope": "demo_scope",
+      "identity_confirmed": true,
+      "subject_id": "subject_demo",
+      "as_of": "2025-01-31",
+      "records": [
+        {
+          "account_id": "account_demo",
+          "currency": "INR",
+          "minor_digits": 2,
+          "balance_minor": 19000,
+          "status": "open",
+          "opened_on": "2024-12-01"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "evidence_demo",
+      "kind": "statement",
+      "captured_on": "2025-02-01"
+    }
+  ]
+}

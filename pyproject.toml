@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-file-reviewkit"
+version = "0.1.0"
+description = "Offline, comparison-scoped credit file discrepancy review"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+credit-file-reviewkit = "credit_file_reviewkit.cli:main"
+
+[tool.setuptools]
+packages = ["credit_file_reviewkit"]

@@ -1,0 +1,11 @@
+{
+  "input_fingerprint": "c953e87ad6d60104c1911c92928814708c93419b3543515707dce4783f99254c",
+  "selected": [
+    {
+      "finding_id": "f000001",
+      "evidence_ids": [
+        "evidence_demo"
+      ]
+    }
+  ]
+}
